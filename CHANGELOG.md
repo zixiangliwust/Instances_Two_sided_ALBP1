@@ -5,7 +5,16 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-## [Unreleased]
+## [1.2.0] - 2026-12-26
+
+### Added
+- Updated README from `Descriptions of instance set.docx`, including the type-I and cost-oriented variants and references [1]–[9].
+- Tracked `Descriptions of instance set.docx` as the source instance description.
+- Added a document index entry for the DOCX description.
+
+### Changed
+- Corrected the reference order for the enhanced-methods paper [8] and cost-oriented conference paper [9].
+- Clarified that cost instances extend corresponding base instances and that the computational results are stored in the tracked ZIP archive.
 
 ## [1.1.0] - 2026-10-21
 
