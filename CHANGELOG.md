@@ -5,6 +5,12 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.6.0] - 2027-01-02
+
+### Added
+- `Instances_Cost_TALBP1_Roshani/` — 70 cost-oriented two-sided instances from Roshani, Fattahi, Roshani, Salehi and Roshani (2012). Each file stores task wage rates, station cost, and mated-station cost. Small problems P9, P12 and P16 keep the two Table 3 mated-station cost settings and are named `P{tasks}_{cycle}_msc25.txt` and `P{tasks}_{cycle}_msc10.txt`. Medium and large problems use station cost 500 and mated-station cost 800, and are named `P{tasks}_{cycle}.txt`.
+- README section and reference [16] for the Roshani cost-oriented instances.
+
 ## [1.5.0] - 2027-01-01
 
 ### Added

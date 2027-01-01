@@ -56,6 +56,22 @@ The stochastic instances utilized in [15] are stored in the `Instances_Stochasti
 
 Each file is named `P{tasks}_{cycle}_{low|high}_{alpha}.txt`, for example `P9_5_low_0.90.txt` and `P148_255_high_0.975.txt`. The files keep the task directions of the corresponding problem family and store one task-time row per task as `task mean variance`. The P65 files keep the precedence relation `50,65` of the stochastic source data.
 
+## 7. Cost-oriented two-sided assembly line balancing problem of Roshani et al.
+
+The cost-oriented instances utilized in [16] are stored in the `Instances_Cost_TALBP1_Roshani` folder. This set is distinct from `Instances_Cost_TALBP1`, which stores the tool-and-salary cost data of [9]. In [16], each task has a wage rate, the wage of a station is the maximum wage of the tasks assigned to that station, and that wage is paid for the full cycle time. The total cost per product also includes a transportation cost for each mated-station and a machinery cost for each single station. The folder contains 70 files. Task times, task directions, and precedence relations are taken from the corresponding problem family in `Instances`. P148 already stores the modified task times of tasks 79 and 108 used in [16]. The wage rates are those of Appendix A1–A7 in [16]. The cycle times follow Tables 3 and 4 of [16]:
+
+- P9: 3, 4, 5, 6
+- P12: 4, 5, 6, 7, 8
+- P16: 15, 16, 18, 19, 20, 21, 22
+- P24: 18, 20, 24, 25, 30, 35, 40
+- P65: 326, 381, 423, 461, 490, 544, 594, 669
+- P148: 204, 255, 320, 357, 394, 425, 459, 510, 560, 615, 710
+- P205: 1050, 1158, 1322, 1430, 1550, 1699, 1888, 2020, 2345, 2587, 2763, 2898
+
+For the small problems P9, P12 and P16, Table 3 of [16] uses two mated-station cost settings. The station cost is 20 in both settings, and the mated-station cost is 25 or 10. Those files are named `P{tasks}_{cycle}_msc25.txt` and `P{tasks}_{cycle}_msc10.txt`, for example `P9_3_msc25.txt` and `P9_3_msc10.txt`. For the medium and large problems P24, P65, P148 and P205, the station cost is 500 and the mated-station cost is 800. Those files keep the `P{tasks}_{cycle}.txt` naming, for example `P24_18.txt`.
+
+The files add `<station cost>`, `<mated_station cost>` and `<wage rate>`. Each wage-rate line is `task wage`.
+
 ## References
 
 [1] Zixiang Li, Qiuhua Tang, Liping Zhang. Two-sided assembly line balancing problem of type I: Improvements, a simple algorithm and a comprehensive study. *Computers & Operations Research*, 2017, 79: 78–93.
@@ -88,6 +104,8 @@ Each file is named `P{tasks}_{cycle}_{low|high}_{alpha}.txt`, for example `P9_5_
 
 [15] Uğur Özcan. Balancing stochastic two-sided assembly lines: A chance-constrained, piecewise-linear, mixed integer program and a simulated annealing algorithm. *European Journal of Operational Research*, 2010, 205(1): 81–97. DOI: [10.1016/j.ejor.2009.11.033](https://doi.org/10.1016/j.ejor.2009.11.033).
 
+[16] Abdolreza Roshani, Parviz Fattahi, Abdolhassan Roshani, Mohsen Salehi, Arezoo Roshani. Cost-oriented two-sided assembly line balancing problem: A simulated annealing approach. *International Journal of Computer Integrated Manufacturing*, 2012, 25(8): 689–715. DOI: [10.1080/0951192X.2012.664786](https://doi.org/10.1080/0951192X.2012.664786).
+
 The other instances for the assembly/disassembly line balancing problem in papers by our team are accessible on GitHub at [https://github.com/zixiangliwust?tab=repositories](https://github.com/zixiangliwust?tab=repositories).
 
 ---
@@ -100,8 +118,9 @@ The other instances for the assembly/disassembly line balancing problem in paper
 - [Instances_Multiple_Constraints/](Instances_Multiple_Constraints/) — type-I instances with positional, zoning, and synchronism constraints
 - [Instances_Mixed_Model/](Instances_Mixed_Model/) — type-I mixed-model two-sided instances
 - [Instances_Stochastic/](Instances_Stochastic/) — stochastic two-sided instances with low/high variances and chance-constraint levels
+- [Instances_Cost_TALBP1_Roshani/](Instances_Cost_TALBP1_Roshani/) — Roshani cost-oriented instances with task wage rates
 - [CHANGELOG.md](CHANGELOG.md) — version history and changelog
 - [VERSION](VERSION) — current version
 - [LICENSE](LICENSE) — license
 
-**Maintainer:** IISO Team ｜ **Version:** 1.5.0 ｜ **Last Updated:** 2027-01-01
+**Maintainer:** IISO Team ｜ **Version:** 1.6.0 ｜ **Last Updated:** 2027-01-02

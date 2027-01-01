@@ -1,0 +1,61 @@
+<number of tasks>
+12
+<cycle time>
+6
+<station cost>
+20
+<mated_station cost>
+10
+<task times>
+1 2
+2 3
+3 2
+4 3
+5 1
+6 1
+7 3
+8 3
+9 2
+10 2
+11 2
+12 1
+<task directions>
+1 L
+2 R
+3 E
+4 L
+5 E
+6 L
+7 E
+8 R
+9 E
+10 E
+11 E
+12 R
+<wage rate>
+1 2
+2 7
+3 8
+4 5
+5 4
+6 6
+7 7
+8 9
+9 2
+10 2
+11 5
+12 10
+<precedence relations>
+1,4
+2,5
+3,6
+4,7
+5,7
+5,8
+5,9
+6,9
+7,10
+8,10
+9,11
+11,12
+<end>
