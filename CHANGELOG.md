@@ -5,6 +5,12 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.4.0] - 2027-01-01
+
+### Added
+- `Instances_Mixed_Model/` — 51 type-I mixed-model two-sided instances from Li, Janardhanan, Tang and Nielsen (2021). P9–P148 keep the `P{tasks}_{cycle}.txt` naming. P205 files add the first-author surnames `Yuan` and `Delice` because the two papers provide different P205 task times.
+- README section and references [11]–[14] for the mixed-model instances.
+
 ## [1.3.0] - 2027-01-01
 
 ### Added

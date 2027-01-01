@@ -1,0 +1,46 @@
+<number of tasks>
+12
+<number of models>
+2
+<cycle time>
+6
+<task times>
+1 2 3
+2 3 3
+3 2 0
+4 3 2
+5 1 2
+6 1 0
+7 3 2
+8 3 1
+9 2 1
+10 2 3
+11 0 2
+12 0 1
+<task directions>
+1 L
+2 R
+3 E
+4 L
+5 E
+6 L
+7 E
+8 R
+9 E
+10 E
+11 E
+12 R
+<precedence relations>
+1,4
+2,5
+3,6
+4,7
+5,7
+5,8
+5,9
+6,9
+7,10
+8,10
+9,11
+11,12
+<end>

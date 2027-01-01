@@ -26,6 +26,22 @@ The added fields use the same tagged layout as the base instances:
 - `<negative zoning constraints>`: each line is `task_i,task_j`, meaning that the two tasks must not be assigned to the same mated-station.
 - `<synchronism constraints>`: each line is `task_i,task_j`, meaning that the two tasks must be processed synchronously on opposite sides of the same mated-station.
 
+## 5. Type-I mixed-model two-sided assembly line balancing problem
+
+The mixed-model instances utilized in [11] are stored in the `Instances_Mixed_Model` folder. Each file keeps the task directions and precedence relations of the corresponding problem family in `Instances`, and replaces the single-model task times with the model-specific task times of the mixed-model benchmarks. The folder contains 51 files. The cycle times follow Table 3 of [11]:
+
+- P9: 4, 5, 6
+- P12: 5, 6, 7, 8
+- P16: 15, 16, 18, 19, 21, 22
+- P24: 20, 24, 25, 30, 35, 40
+- P65: 326, 381, 435, 490, 544
+- P148: 204, 255, 306, 357, 408, 459, 510
+- P205: 1133, 1322, 1510, 1699, 1888, 2077, 2266, 2454, 2643, 2832
+
+P9, P12, P16, P24, P65 and P148 use the mixed-model task times of Özcan and Toklu [12] and keep the `P{tasks}_{cycle}.txt` naming, for example `P9_4.txt`. P205 has two task-time sets, taken from Yuan, Zhang, Shao and Jiang [13] and Delice, Kızılkaya Aydoğan, Özcan and İlkay [14]. Those files add the first author’s surname, for example `P205_1133_Yuan.txt` and `P205_1133_Delice.txt`.
+
+The mixed-model files add `<number of models>` and store one task-time row per task, with one column for each model. All models are assumed to have the same production proportion. A task time of `0` means that the model does not process that task.
+
 ## References
 
 [1] Zixiang Li, Qiuhua Tang, Liping Zhang. Two-sided assembly line balancing problem of type I: Improvements, a simple algorithm and a comprehensive study. *Computers & Operations Research*, 2017, 79: 78–93.
@@ -48,6 +64,14 @@ The added fields use the same tagged layout as the base instances:
 
 [10] Qiuhua Tang, Zixiang Li, Liping Zhang, Christodoulos A. Floudas, Xiaojun Cao. Effective hybrid teaching-learning-based optimization algorithm for balancing two-sided assembly lines with multiple constraints. *Chinese Journal of Mechanical Engineering*, 2015, 28(5): 1067–1079. DOI: [10.3901/CJME.2015.0630.084](https://doi.org/10.3901/CJME.2015.0630.084).
 
+[11] Zixiang Li, Mukund Nilakantan Janardhanan, Qiuhua Tang, Peter Nielsen. Local search methods for type I mixed-model two-sided assembly line balancing problems. *Memetic Computing*, 2021, 13(1): 111–130. DOI: [10.1007/s12293-020-00319-0](https://doi.org/10.1007/s12293-020-00319-0).
+
+[12] Uğur Özcan, Bilal Toklu. Balancing of mixed-model two-sided assembly lines. *Computers & Industrial Engineering*, 2009, 57(1): 217–227. DOI: [10.1016/j.cie.2008.11.012](https://doi.org/10.1016/j.cie.2008.11.012).
+
+[13] Biao Yuan, Chaoyong Zhang, Xinyu Shao, Zhibin Jiang. An effective hybrid honey bee mating optimization algorithm for balancing mixed-model two-sided assembly lines. *Computers & Operations Research*, 2015, 53: 32–41. DOI: [10.1016/j.cor.2014.07.011](https://doi.org/10.1016/j.cor.2014.07.011).
+
+[14] Yılmaz Delice, Emel Kızılkaya Aydoğan, Uğur Özcan, Mehmet Sıtkı İlkay. A modified particle swarm optimization algorithm to mixed-model two-sided assembly line balancing. *Journal of Intelligent Manufacturing*, 2017, 28: 23–36. DOI: [10.1007/s10845-014-0959-7](https://doi.org/10.1007/s10845-014-0959-7).
+
 The other instances for the assembly/disassembly line balancing problem in papers by our team are accessible on GitHub at [https://github.com/zixiangliwust?tab=repositories](https://github.com/zixiangliwust?tab=repositories).
 
 ---
@@ -58,8 +82,9 @@ The other instances for the assembly/disassembly line balancing problem in paper
 - [Instances/](Instances/) — type-I two-sided assembly line balancing instances
 - [Instances_Cost_TALBP1/](Instances_Cost_TALBP1/) — cost-oriented instances with a given cycle time
 - [Instances_Multiple_Constraints/](Instances_Multiple_Constraints/) — type-I instances with positional, zoning, and synchronism constraints
+- [Instances_Mixed_Model/](Instances_Mixed_Model/) — type-I mixed-model two-sided instances
 - [CHANGELOG.md](CHANGELOG.md) — version history and changelog
 - [VERSION](VERSION) — current version
 - [LICENSE](LICENSE) — license
 
-**Maintainer:** IISO Team ｜ **Version:** 1.3.0 ｜ **Last Updated:** 2027-01-01
+**Maintainer:** IISO Team ｜ **Version:** 1.4.0 ｜ **Last Updated:** 2027-01-01
