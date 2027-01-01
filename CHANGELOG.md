@@ -5,6 +5,12 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.5.0] - 2027-01-01
+
+### Added
+- `Instances_Stochastic/` — 210 stochastic two-sided instances from Özcan (2010). Each file stores normally distributed task times as mean and variance, uses the cycle times of Tables 1–4, and covers low/high variance levels and \(\alpha\in\{0.90,0.95,0.975\}\). Files are named `P{tasks}_{cycle}_{low|high}_{alpha}.txt`.
+- README section and reference [15] for the stochastic instances.
+
 ## [1.4.0] - 2027-01-01
 
 ### Added

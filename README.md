@@ -42,6 +42,20 @@ P9, P12, P16, P24, P65 and P148 use the mixed-model task times of Özcan and Tok
 
 The mixed-model files add `<number of models>` and store one task-time row per task, with one column for each model. All models are assumed to have the same production proportion. A task time of `0` means that the model does not process that task.
 
+## 6. Stochastic two-sided assembly line balancing problem
+
+The stochastic instances utilized in [15] are stored in the `Instances_Stochastic` folder. Task times are independent and normally distributed. The mean of each task is the original deterministic task time, and the task variances are those of the STALBP data set generated as described in [15]: low variances lie in \([0,(t_i/4)^2]\) and high variances lie in \([0,(t_i/2)^2]\). Three chance-constraint levels are used: \(\alpha\in\{0.90,0.95,0.975\}\), with corresponding \(z_\alpha\) values of 1.28, 1.645, and 1.96. The folder contains 210 files. The cycle times follow Tables 1–4 of [15]:
+
+- P9: 5, 6
+- P12: 5, 6, 7, 8
+- P16: 16, 19, 22
+- P24: 20, 25, 30, 35, 40
+- P65: 326, 381, 435, 490, 544
+- P148: 255, 306, 357, 408, 459, 510
+- P205: 1133, 1322, 1510, 1699, 1888, 2077, 2266, 2454, 2643, 2832
+
+Each file is named `P{tasks}_{cycle}_{low|high}_{alpha}.txt`, for example `P9_5_low_0.90.txt` and `P148_255_high_0.975.txt`. The files keep the task directions of the corresponding problem family and store one task-time row per task as `task mean variance`. The P65 files keep the precedence relation `50,65` of the stochastic source data.
+
 ## References
 
 [1] Zixiang Li, Qiuhua Tang, Liping Zhang. Two-sided assembly line balancing problem of type I: Improvements, a simple algorithm and a comprehensive study. *Computers & Operations Research*, 2017, 79: 78–93.
@@ -72,6 +86,8 @@ The mixed-model files add `<number of models>` and store one task-time row per t
 
 [14] Yılmaz Delice, Emel Kızılkaya Aydoğan, Uğur Özcan, Mehmet Sıtkı İlkay. A modified particle swarm optimization algorithm to mixed-model two-sided assembly line balancing. *Journal of Intelligent Manufacturing*, 2017, 28: 23–36. DOI: [10.1007/s10845-014-0959-7](https://doi.org/10.1007/s10845-014-0959-7).
 
+[15] Uğur Özcan. Balancing stochastic two-sided assembly lines: A chance-constrained, piecewise-linear, mixed integer program and a simulated annealing algorithm. *European Journal of Operational Research*, 2010, 205(1): 81–97. DOI: [10.1016/j.ejor.2009.11.033](https://doi.org/10.1016/j.ejor.2009.11.033).
+
 The other instances for the assembly/disassembly line balancing problem in papers by our team are accessible on GitHub at [https://github.com/zixiangliwust?tab=repositories](https://github.com/zixiangliwust?tab=repositories).
 
 ---
@@ -83,8 +99,9 @@ The other instances for the assembly/disassembly line balancing problem in paper
 - [Instances_Cost_TALBP1/](Instances_Cost_TALBP1/) — cost-oriented instances with a given cycle time
 - [Instances_Multiple_Constraints/](Instances_Multiple_Constraints/) — type-I instances with positional, zoning, and synchronism constraints
 - [Instances_Mixed_Model/](Instances_Mixed_Model/) — type-I mixed-model two-sided instances
+- [Instances_Stochastic/](Instances_Stochastic/) — stochastic two-sided instances with low/high variances and chance-constraint levels
 - [CHANGELOG.md](CHANGELOG.md) — version history and changelog
 - [VERSION](VERSION) — current version
 - [LICENSE](LICENSE) — license
 
-**Maintainer:** IISO Team ｜ **Version:** 1.4.0 ｜ **Last Updated:** 2027-01-01
+**Maintainer:** IISO Team ｜ **Version:** 1.5.0 ｜ **Last Updated:** 2027-01-01
