@@ -15,6 +15,17 @@ The computational results reported in [8] are archived in `Results in 10.1007s11
 - `Comparative results/`: Excel workbooks comparing mathematical models, branch-bound-and-remember methods, published methods, and newly developed methods.
 - `Detailed results/`: text files with detailed results for the tested algorithms and models, including runs under different time limits.
 
+## 4. Type-I two-sided assembly line balancing problem with multiple constraints
+
+The multi-constraint instances utilized in [10] are stored in the `Instances_Multiple_Constraints` folder. Each file keeps the task times, cycle time, task directions, and precedence relations of the corresponding base instance in `Instances`, and adds positional constraints, positive zoning constraints, negative zoning constraints, and synchronism constraints. The constraints are defined for each problem family (P9, P12, P16, P24, P65, P148, and P205) and are therefore shared by every cycle-time instance of that family. The folder contains 59 files, named in the same way as the `Instances` folder, for example `P9_7.txt`.
+
+The added fields use the same tagged layout as the base instances:
+
+- `<positional constraints>`: each line is `task,station`, meaning that the task must be assigned to the given mated-station.
+- `<positive zoning constraints>`: each line lists the tasks that must be assigned to the same station.
+- `<negative zoning constraints>`: each line is `task_i,task_j`, meaning that the two tasks must not be assigned to the same mated-station.
+- `<synchronism constraints>`: each line is `task_i,task_j`, meaning that the two tasks must be processed synchronously on opposite sides of the same mated-station.
+
 ## References
 
 [1] Zixiang Li, Qiuhua Tang, Liping Zhang. Two-sided assembly line balancing problem of type I: Improvements, a simple algorithm and a comprehensive study. *Computers & Operations Research*, 2017, 79: 78–93.
@@ -35,6 +46,8 @@ The computational results reported in [8] are archived in `Results in 10.1007s11
 
 [9] Zixiang Li, Sadegh Niroomand, Ibrahim Kucukkoc. Mathematical formulation and meta-heuristic algorithms for cost-oriented two-sided assembly line balancing problem. In *Proceedings of the 11th International Symposium on Intelligent Manufacturing and Service Systems (IMSS’21)*, Sakarya University, Sakarya, Turkey, 2021: 98–107.
 
+[10] Qiuhua Tang, Zixiang Li, Liping Zhang, Christodoulos A. Floudas, Xiaojun Cao. Effective hybrid teaching-learning-based optimization algorithm for balancing two-sided assembly lines with multiple constraints. *Chinese Journal of Mechanical Engineering*, 2015, 28(5): 1067–1079. DOI: [10.3901/CJME.2015.0630.084](https://doi.org/10.3901/CJME.2015.0630.084).
+
 The other instances for the assembly/disassembly line balancing problem in papers by our team are accessible on GitHub at [https://github.com/zixiangliwust?tab=repositories](https://github.com/zixiangliwust?tab=repositories).
 
 ---
@@ -42,8 +55,11 @@ The other instances for the assembly/disassembly line balancing problem in paper
 ## Document Index
 
 - [Descriptions of instance set (DOCX)](Descriptions%20of%20instance%20set.docx) — original instance-set description
+- [Instances/](Instances/) — type-I two-sided assembly line balancing instances
+- [Instances_Cost_TALBP1/](Instances_Cost_TALBP1/) — cost-oriented instances with a given cycle time
+- [Instances_Multiple_Constraints/](Instances_Multiple_Constraints/) — type-I instances with positional, zoning, and synchronism constraints
 - [CHANGELOG.md](CHANGELOG.md) — version history and changelog
 - [VERSION](VERSION) — current version
 - [LICENSE](LICENSE) — license
 
-**Maintainer:** IISO Team ｜ **Version:** 1.2.0 ｜ **Last Updated:** 2026-12-26
+**Maintainer:** IISO Team ｜ **Version:** 1.3.0 ｜ **Last Updated:** 2027-01-01
